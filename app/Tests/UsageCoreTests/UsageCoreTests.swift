@@ -211,6 +211,7 @@ final class Counter: @unchecked Sendable {
         let r = NOW + 5 * 3600 - 10 * 60  // window 10 min old
         #expect(Pace.predict(.session, current: w(5, r), history: [], now: NOW) == nil)
         #expect(Pace.predict(.session, current: nil, history: [], now: NOW) == nil)
+        #expect(Pace.predict(.weekly, current: w(8, NOW + 7 * 86400 - 7 * 3600), history: [], now: NOW) == nil)  // 7h into the week
     }
     @Test func ignoresOtherWindowsAndRejectsDrops() {
         let old = HistorySample(t: NOW - 3600, session: w(90, NOW - 60), weekly: nil)  // previous window

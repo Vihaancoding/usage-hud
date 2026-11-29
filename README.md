@@ -55,7 +55,7 @@ Each usage change is stored locally (`history.json`, last 8 days). For each wind
 | 60–99% | **On pace** · 84% at reset (green) |
 | < 60% | **Low pace** (grey) |
 
-A hollow dot and `~` mean low confidence. There's no prediction in the first 15 minutes (session) or 6 hours (weekly) after a reset. Hover the line for details. Usage percentages don't reveal token counts, so no token estimate is shown.
+A hollow dot and `~` mean low confidence. There's no prediction in the first 30 minutes (session) or 24 hours (weekly) after a reset. Hover the line for details. Usage percentages don't reveal token counts, so no token estimate is shown.
 
 ## Privacy and security
 

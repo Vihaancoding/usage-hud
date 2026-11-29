@@ -16,7 +16,7 @@ public enum WindowKind: Sendable {
     case session, weekly
     public var duration: TimeInterval { self == .session ? 5 * 3600 : 7 * 86400 }
     var lookback: TimeInterval { self == .session ? 3600 : 86400 }
-    var minSpan: TimeInterval { self == .session ? 15 * 60 : 6 * 3600 }
+    var minSpan: TimeInterval { self == .session ? 30 * 60 : 24 * 3600 }
 }
 
 public struct PacePrediction: Equatable, Sendable {
